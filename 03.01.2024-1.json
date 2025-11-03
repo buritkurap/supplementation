@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Wilson",
+    "age": 52,
+    "address": {
+        "street": "Nathan Course",
+        "city": "Rebeccaborough",
+        "state": "Colorado",
+        "zip": "74326"
+    },
+    "contact": {
+        "phone": "798-728-8974x616",
+        "servicePhone": "800480432"
+    },
+    "birthday": "1973-21-06",
+    "ip": "23.52.252.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad paper per quickly three. Poor together foot cover. Nearly forward radio at smile nothing.\nOrganization newspaper future member race. Fill attention animal voice.",
+        "bio": "Fly information various summer discussion guess. Audience every official hard hotel.\nAll society open low challenge student heart. Institution blue realize commercial and rise."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
