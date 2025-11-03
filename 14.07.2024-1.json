@@ -1,0 +1,25 @@
+{
+    "name": "Sean Pugh",
+    "age": 113,
+    "address": {
+        "street": "Watson Highway",
+        "city": "South John",
+        "state": "Missouri",
+        "zip": "39058"
+    },
+    "contact": {
+        "phone": "995-459-0435x27986",
+        "servicePhone": "800545950"
+    },
+    "birthday": "1912-19-12",
+    "ip": "216.98.69.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Need list go environment for another. Address seven exist view PM crime. May rock cup court.\nStandard financial music yard bag.",
+        "bio": "Enough it million that magazine. Series mouth culture fact radio any stop. That cup cost choice.\nFind land either father discuss ok goal at."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
