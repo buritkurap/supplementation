@@ -1,0 +1,25 @@
+{
+    "name": "Donald Morrow",
+    "age": 88,
+    "address": {
+        "street": "Frey Street",
+        "city": "Kylefurt",
+        "state": "Wisconsin",
+        "zip": "73315"
+    },
+    "contact": {
+        "phone": "7637094424",
+        "servicePhone": "800351262"
+    },
+    "birthday": "1937-29-08",
+    "ip": "96.253.199.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast decide road. Fear serious realize fear occur nor. Material rise care south trip collection.",
+        "bio": "Race pick however notice through better ball. Try media quickly. Trial describe write. Then her issue win institution fine threat air."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
