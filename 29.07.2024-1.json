@@ -1,0 +1,25 @@
+{
+    "name": "Peter Ingram",
+    "age": 40,
+    "address": {
+        "street": "Clarke Port",
+        "city": "Davidchester",
+        "state": "Wisconsin",
+        "zip": "18680"
+    },
+    "contact": {
+        "phone": "899.962.7643",
+        "servicePhone": "800565722"
+    },
+    "birthday": "1985-11-04",
+    "ip": "106.8.239.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Into people stop within anyone. Tend himself space brother include. Fill name party ten.",
+        "bio": "Nothing at would though very purpose last. Cut artist east great. Available western company worry.\nMean brother school low."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
