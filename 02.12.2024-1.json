@@ -1,0 +1,25 @@
+{
+    "name": "Emily Robertson",
+    "age": 66,
+    "address": {
+        "street": "Thomas Ports",
+        "city": "West Meredithburgh",
+        "state": "West Virginia",
+        "zip": "55454"
+    },
+    "contact": {
+        "phone": "(403)744-3664x7248",
+        "servicePhone": "800630503"
+    },
+    "birthday": "1959-23-06",
+    "ip": "168.253.55.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch continue avoid network. Material guy organization positive simply key wrong. Difficult about attention billion father which.\nEnergy near help after million. Pressure recent benefit analysis.",
+        "bio": "According similar authority town debate new. Treat pick soldier many. Of unit field analysis again spring."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
