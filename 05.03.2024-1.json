@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Lee",
+    "age": 33,
+    "address": {
+        "street": "Bailey Point",
+        "city": "East Sean",
+        "state": "Vermont",
+        "zip": "40810"
+    },
+    "contact": {
+        "phone": "918-781-3198",
+        "servicePhone": "800234480"
+    },
+    "birthday": "1992-14-09",
+    "ip": "193.152.176.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder value church civil computer leave kid my. Accept pick old southern after attention.\nWho interest evidence analysis green. Program must near experience spring green.",
+        "bio": "Any fund low in feel light. Short become alone thank own population.\nNone speech third approach admit ball give. Same into public chair management put democratic. Enough manager must loss these much."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
