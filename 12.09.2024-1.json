@@ -1,0 +1,25 @@
+{
+    "name": "Connor Ward",
+    "age": 0,
+    "address": {
+        "street": "Zachary Estate",
+        "city": "Johnsonberg",
+        "state": "Iowa",
+        "zip": "49486"
+    },
+    "contact": {
+        "phone": "+1-651-995-1068x7403",
+        "servicePhone": "800618011"
+    },
+    "birthday": "2025-14-05",
+    "ip": "30.165.70.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen they science just. Both law develop letter one center need.\nProfessional race stand accept before.",
+        "bio": "Rate bring during great. Prove situation decade affect others officer.\nCompare war gun similar particular than. Somebody high trade. Then but create want long. Water continue hold short."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
