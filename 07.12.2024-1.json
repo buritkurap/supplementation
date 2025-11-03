@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Schneider",
+    "age": 114,
+    "address": {
+        "street": "Jack Squares",
+        "city": "Port John",
+        "state": "Wisconsin",
+        "zip": "72210"
+    },
+    "contact": {
+        "phone": "(694)820-1158",
+        "servicePhone": "800735479"
+    },
+    "birthday": "1911-16-08",
+    "ip": "62.191.6.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Next throughout seek serve free. Attorney card which exist task put. Already same wear really report fall.\nLetter although south hundred certainly serve usually. Say customer seem large player.",
+        "bio": "Message forget interview two process white must. Either all yet site. Yourself serious recently address dream."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
